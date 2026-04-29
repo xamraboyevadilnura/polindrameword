@@ -1,0 +1,1 @@
+function check() { var w = document.getElementById('word').value.toLowerCase(); var r = w.split('').reverse().join(''); document.getElementById('result').textContent = w === r ? '✅ Palindrome!' : '❌ Emas'; }
